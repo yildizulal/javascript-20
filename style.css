@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+.app-title {
+    text-align: center;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5A0E24;
+}
+
+.drag-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.header {
+    padding: .5rem;
+    font-size: 1rem;
+    color: white;
+    background-color: #B9375D;
+    border-radius: 1rem;
+}
+
+.progress-column .header {
+    background-color: #76153C;
+}
+
+.done-column .header {
+    background-color: #D34E4E;
+}
+
+.drag-column {
+    width: 350px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: .5rem;
+    background-color: #EEEEEE;
+}
+
+.drag-item-list {
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.5rem;
+}
+
+.drag-item {
+    padding: .5rem;
+    background-color: #E7D3D3;
+    border-radius: 1rem;
+    color: #5A0E24;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.add-btn-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.plus-span {
+    padding: .5rem 1rem;
+    font-size: 1.5rem;
+    background-color: #D25D5D;
+    color: white;
+    cursor: pointer;
+    border-radius: 1rem;
+}
+
+.plus-span:hover,
+.update:hover {
+    opacity: .8;
+}
+
+.update {
+    padding: .5rem 2rem;
+    background-color: rgb(128, 13, 13);
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .5s;
+    border-radius: 1rem;
+    display: none;
+}
+
+.add-container {
+    min-height: 100px;
+    background-color: white;
+    border-radius: 1rem;
+    padding: .5rem;
+    margin-top: 1rem;
+    display: none;
+}
+
+.add-item {
+    color: black;
+    width: 100%;
+    min-height: 50px;
+    height: auto;
+    padding: 10px;
+}
+
+.add-item:focus {
+    outline: none;
+}
+
+.over {
+    padding: 50px 10px;
+}
